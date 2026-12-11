@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>우리 아이 종합영양제 정리본</title>
-<meta name="claude:search" content="어린이 종합영양제 11종을 성분표 기준으로 비교한 약사의 정리본 페이지. 성분별 기능, 고민별 추천, 비타민·미네랄·부원료 비교표, 제품별 설명 카드를 스크롤하며 읽는다. 연한 핑크와 베이지 톤의 카드형 디자인으로, 키즈 멀티비타민 비교 가이드에 가깝다.">
+<meta name="claude:search" content="어린이 종합영양제 12종을 성분표 기준으로 비교한 약사의 정리본 페이지. 성분별 기능, 고민별 추천, 비타민·미네랄·부원료 비교표, 제품별 설명 카드를 스크롤하며 읽는다. 연한 핑크와 베이지 톤의 카드형 디자인으로, 키즈 멀티비타민 비교 가이드에 가깝다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
@@ -113,6 +113,12 @@ td.sub{font-size:13px;vertical-align:top;text-align:left}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chips span{font-size:14px;padding:3px 10px;border-radius:8px;background:var(--beige)}
 .warn{margin-top:8px;font-size:14px;background:var(--rosebg);color:var(--roseink);border-radius:10px;padding:8px 12px}
+.herb{margin-top:10px;background:var(--beige);border-radius:12px;padding:12px 14px;display:grid;gap:8px}
+.herb .hn{font-size:12px;color:var(--soft);margin:0}
+.herb div{background:var(--card);border-radius:10px;padding:8px 12px}
+.herb b{display:block;font-size:13px;color:var(--roseink);font-weight:500}
+.herb p{margin:2px 0 0;font-size:14px;line-height:1.5}
+.herb small{display:block;font-size:12px;color:var(--soft)}
 .caution{font-size:13px;color:var(--red);margin-top:6px;line-height:1.5}
 table.ul{width:220px;min-width:0;margin-top:10px;font-size:13px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 table.ul caption{caption-side:top;text-align:left;font-size:13px;color:var(--sand);padding-bottom:4px}
@@ -136,12 +142,12 @@ footer ul{padding-left:18px;margin:10px 0 0}
 <header class="hero wrap">
   <p class="eyebrow">다니약사 정리본 · 우리 아이 종합영양제</p>
   <h1>우리 아이 종합영양제,<br>뭘 골라야 할까요?</h1>
-  <p class="intro">안녕하세요, 다니약사예요! 약사인 저도 아이를 낳기 전엔 "어린이 영양제 다 비슷한 거 아니야?" 했던 시절이 있었어요. 엄마가 되고 나니 하나를 골라도 내 아이에게 맞는 걸로 깐깐하게 고르고 싶더라구요. <b>공부는 제가 할게요.</b> 11가지 제품을 성분표 기준으로 꼼꼼히 비교해 봤어요.</p>
+  <p class="intro">안녕하세요, 다니약사예요! 약사인 저도 아이를 낳기 전엔 "어린이 영양제 다 비슷한 거 아니야?" 했던 시절이 있었어요. 엄마가 되고 나니 하나를 골라도 내 아이에게 맞는 걸로 깐깐하게 고르고 싶더라구요. <b>공부는 제가 할게요.</b> 12가지 제품을 성분표 기준으로 꼼꼼히 비교해 봤어요.</p>
   <a class="promo" href="https://papas-promise.com/surl/P/105" target="_blank" rel="noopener">
     <div><strong>이뮨파파 5차 팝업 공구 진행 중 · 12/13까지</strong><span>약사 엄마의 정착템, 1년 넘게 먹이고 있는 면역 중심 종합영양제</span></div>
     <span class="btn">공구 보러가기 →</span>
   </a>
-  <div class="shelf" id="shelf" aria-label="비교한 제품 11가지"></div>
+  <div class="shelf" id="shelf" aria-label="비교한 제품 12가지"></div>
 </header>
 
 <div class="wrap">
@@ -217,7 +223,7 @@ footer ul{padding-left:18px;margin:10px 0 0}
 <section class="band wrap" id="compare">
   <h2>한눈에 비교</h2>
   <p class="lead">비타민·미네랄 함량에도 차이가 있지만, 부원료 차이가 크다는 게 한눈에 보이죠?</p>
-  <div class="cap"><span>어린이 종합비타민 비교 · @dani_yaksa</span><span>옆으로 밀어서 11개 제품을 모두 볼 수 있어요 →</span></div>
+  <div class="cap"><span>어린이 종합비타민 비교 · @dani_yaksa</span><span>옆으로 밀어서 12개 제품을 모두 볼 수 있어요 →</span></div>
   <div class="tw"><table id="tbl"></table></div>
 </section>
 
@@ -316,7 +322,17 @@ const P=[
  m:{Mg:"2.5 mg",Zn:"5 mg"},
  sub:["홍삼 8 mg","작약 10 mg","황기 10 mg"],
  feat:"구성, 함량, 부원료까지 좋아요! 홍삼, 황기, 작약이 함께 들어 있어요.",
- who:["밥을 잘 안 먹고 기력이 허약한 아이"],warn:"열이 많고 땀이 많은 아이들은 홍삼, 황기가 잘 안 맞을 수 있어요."}
+ who:["밥을 잘 안 먹고 기력이 허약한 아이"],warn:"열이 많고 땀이 많은 아이들은 홍삼, 황기가 잘 안 맞을 수 있어요."},
+{id:"torakids",brand:"네이쳐스팜",name:"토라키즈 젤리",th:"토라키즈\n젤리",age:"18개월 이상",dose:"1포",
+ v:{B1:"9 mg",B2:"4 mg",B3:"4.5 mg",B6:"8 mg"},m:{},
+ sub:["엉겅퀴","탱자","죽엽","민들레","울금","황금","작약","감초","헛개나무열매","젖산칼슘","복합황금추출물","타우린","아세로라","파파야"],
+ feat:"비타민B군(B1·B2·B6·나이아신)에 생약 부원료를 많이 배합했어요. 열을 다스리는 원료와 소화, 간 대사 관련 원료가 함께 들어 있어요.",
+ herb:[["① 청열·항염 관련","죽엽 · 황금 · 민들레 · 엉겅퀴 · 울금","한의학적으로 열과 관련된 증상을 다스리는 방향"],
+  ["② 소화 및 위장관 기능","탱자 · 작약 · 감초 · 파파야","위장관 운동, 경련성 불편감, 소화 관련 배합"],
+  ["③ 간·담즙 대사 관련","울금 · 헛개나무열매 · 타우린","간 보호, 담즙산 및 대사 관련 원료"],
+  ["④ 에너지 대사","비타민 B1 · B2 · B3 · B6","토라키즈의 실제 식약처 인정 기능성"]],
+ caution:"비타민B군 함량이 너무 높은 편이고, 비타민 구성이 아쉬워요.",
+ who:["열이 많은 아이"]}
 ];
 const byId=Object.fromEntries(P.map(p=>[p.id,p]));
 const img=p=>`img/${p.id}.webp`;
@@ -365,6 +381,7 @@ document.getElementById("prods").innerHTML=P.map(p=>`<article class="card pc ${p
 <p class="lbl">부원료</p>${p.sub.length?`<div class="chips">${p.sub.map(s=>`<span>${s}</span>`).join("")}</div>`:"<p>없음</p>"}
 <p class="lbl">특징</p><p>${p.feat}</p>
 ${p.zinc?`<table class="ul"><caption>아연 상한섭취량</caption><tr><th>1~2세</th><td>6 mg</td></tr><tr><th>3~5세</th><td>9 mg</td></tr></table>`:""}
+${p.herb?`<div class="herb"><p class="hn">생약 배합을 목적별로 나누면 · 원료 특성에 따른 추정이며 제조사 공식 배합 목적은 아니에요</p>${p.herb.map(([t,i,d])=>`<div><b>${t}</b><p>${i}</p><small>${d}</small></div>`).join("")}</div>`:""}
 ${p.caution?`<p class="caution">${p.caution}</p>`:""}
 ${p.who.length?`<p class="lbl">이런 아이에게</p><ul>${p.who.map(w=>`<li>${w}</li>`).join("")}</ul>`:""}
 ${p.warn?`<p class="warn">${p.warn}</p>`:""}
