@@ -72,8 +72,9 @@ nav.jump a.on{background:var(--rose);border-color:var(--rose);color:#fff}
 .fn .ic svg{width:20px;height:20px}
 .lbl{font-size:13px;color:var(--sand);margin:10px 0 4px}
 .fn ul,.pc ul{margin:0;padding-left:18px}
-.pick{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;align-items:start}
-.pick .ph{background:#fff;border-radius:16px;padding:10px;border:1px solid var(--line)}
+.pick{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.pick>div:last-child>h3{text-align:center}
+.pick .ph{width:100%;max-width:220px;justify-self:center;background:#fff;border-radius:16px;padding:10px;border:1px solid var(--line)}
 .checks{list-style:none;padding:0;margin:12px 0 16px;display:grid;gap:8px}
 .checks li{padding-left:28px;position:relative}
 .checks li::before{content:"";position:absolute;left:4px;top:7px;width:12px;height:7px;border-left:2px solid var(--rose);border-bottom:2px solid var(--rose);transform:rotate(-45deg)}
@@ -131,7 +132,7 @@ footer ul{padding-left:18px;margin:10px 0 0}
 .sign{font-family:"Gowun Dodum",sans-serif;font-size:22px;color:var(--ink);margin:6px 0 24px}
 @media(min-width:900px){nav.jump{position:sticky;top:0;z-index:5;background:var(--bg);padding-bottom:10px}}
 @media(max-width:760px){.shelf{grid-template-columns:repeat(4,minmax(0,1fr))}.prods{grid-template-columns:minmax(0,1fr)}.note,.talk{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.pick{grid-template-columns:minmax(0,1fr)}.pick .ph{max-width:220px}table{font-size:13px}th,td{padding:8px 7px}thead th{min-width:84px}thead th img{width:52px;height:52px}th.rowh{min-width:92px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px 7px}thead th{min-width:84px}thead th img{width:52px;height:52px}th.rowh{min-width:92px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.shelf a{transition:none}}
 </style>
 </head>
