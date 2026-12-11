@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>우리 아이 종합영양제 정리본</title>
+<meta name="claude:search" content="어린이 종합영양제 11종을 성분표 기준으로 비교한 약사의 정리본 페이지. 성분별 기능, 고민별 추천, 비타민·미네랄·부원료 비교표, 제품별 설명 카드를 스크롤하며 읽는다. 연한 핑크와 베이지 톤의 카드형 디자인으로, 키즈 멀티비타민 비교 가이드에 가깝다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, warm: a pharmacist mom's handout for other parents
+   IDEA a pharmacy shelf card set: product boxes on a shelf, then tidy info cards like pharmacy leaflets
+   PICTURE the shelf of all 12 product photos, each a link to its card
+   COLOUR beige ground, warm white cards, dusty rose accent, deep rose ink for labels
+   TYPE Gowun Dodum for titles, Noto Sans KR for text
+   LAYOUT title and intro over the shelf; sections as cards; table scrolls sideways with a fixed first column */
+:root{color-scheme:light dark;
+--bg:light-dark(#F6EFE7,#1E1917);
+--card:light-dark(#FFFCF8,#28221F);
+--ink:light-dark(#3B2F2A,#F1E8E0);
+--soft:light-dark(#6E5F57,#C9BBB1);
+--line:light-dark(#E8DCCF,#3D3430);
+--beige:light-dark(#EFE3D5,#342C27);
+--rose:light-dark(#C9708F,#E59BB5);
+--rosebg:light-dark(#F8E6EC,#3A2730);
+--roseink:light-dark(#8C3A58,#F2B9CC);
+--sand:light-dark(#9A7B5F,#D7BC9E);
+--red:light-dark(#C0392B,#FF9A8F)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+img{max-width:100%;display:block}
+a{color:var(--roseink)}
+h1,h2,h3{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-weight:400;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(24px,4vw,30px);line-height:1.25;margin-bottom:6px}
+h3{font-size:20px;line-height:1.3}
+p{margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(16px,4vw)}
+.band{padding-block:clamp(28px,5vw,56px)}
+.lead{color:var(--soft);margin-bottom:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(16px,3vw,24px)}
+.tag{display:inline-block;font-size:13px;line-height:1.4;padding:3px 10px;border-radius:99px;background:var(--rosebg);color:var(--roseink);white-space:nowrap}
+.tag.b{background:var(--beige);color:var(--sand)}
+.eyebrow{font-size:14px;color:var(--roseink);margin-bottom:10px}
+.hero{padding-top:clamp(28px,6vw,64px)}
+.intro{max-width:640px;margin:16px 0 22px;color:var(--soft)}
+.intro b{color:var(--ink);font-weight:500}
+.promo{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;justify-content:space-between;background:var(--rosebg);border:1px solid color-mix(in srgb,var(--rose) 35%,transparent);border-radius:18px;padding:14px 18px;text-decoration:none;color:var(--roseink)}
+.promo strong{font-weight:700;font-size:17px;display:block}
+.promo span{font-size:14px}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:10px 18px;border-radius:99px;background:var(--rose);color:#fff;text-decoration:none;font-weight:500;white-space:nowrap}
+.btn.ghost{background:var(--card);color:var(--roseink);border:1px solid var(--line)}
+.shelf{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:22px}
+.shelf a{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px;text-decoration:none;color:var(--ink);font-size:13px;line-height:1.3;text-align:center;transition:transform .2s}
+.shelf a:hover{transform:translateY(-3px)}
+.shelf img{aspect-ratio:1;object-fit:contain;width:100%;background:#fff;border-radius:10px;margin-bottom:6px}
+.shelf a.me{border-color:var(--rose);background:var(--rosebg)}
+nav.jump{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:none}
+nav.jump a{flex:none;min-height:40px;display:inline-flex;align-items:center;padding:6px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-size:15px}
+nav.jump a.on{background:var(--rose);border-color:var(--rose);color:#fff}
+.note{background:var(--beige);border-radius:18px;padding:clamp(18px,3vw,26px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px 28px;align-items:center}
+.note ul{margin:8px 0 0;padding-left:20px}
+.note .big{font-family:"Gowun Dodum",sans-serif;font-size:22px;line-height:1.4;color:var(--roseink)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.fn h3{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.fn .ic{width:36px;height:36px;border-radius:50%;background:var(--rosebg);color:var(--roseink);display:grid;place-items:center;flex:none}
+.fn .ic svg{width:20px;height:20px}
+.lbl{font-size:13px;color:var(--sand);margin:10px 0 4px}
+.fn ul,.pc ul{margin:0;padding-left:18px}
+.pick{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;align-items:start}
+.pick .ph{background:#fff;border-radius:16px;padding:10px;border:1px solid var(--line)}
+.checks{list-style:none;padding:0;margin:12px 0 16px;display:grid;gap:8px}
+.checks li{padding-left:28px;position:relative}
+.checks li::before{content:"";position:absolute;left:4px;top:7px;width:12px;height:7px;border-left:2px solid var(--rose);border-bottom:2px solid var(--rose);transform:rotate(-45deg)}
+.quote{background:var(--beige);border-radius:16px;padding:16px 18px;margin:4px 0 16px;position:relative}
+.quote p+p{margin-top:8px}
+.deal{border:1px dashed var(--rose);border-radius:16px;padding:16px 18px;display:grid;gap:10px}
+.deal dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:0}
+.deal dt{color:var(--sand);font-size:14px;white-space:nowrap;padding-top:1px}
+.deal dd{margin:0}
+.deal dd ul{margin:0;padding-left:18px}
+.worry{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.worry .card{display:flex;flex-direction:column;gap:12px}
+.worry h3{font-size:19px}
+.mini{display:flex;flex-wrap:wrap;gap:8px}
+.mini a{display:flex;align-items:center;gap:8px;padding:5px 12px 5px 5px;border-radius:99px;background:var(--bg);border:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:15px;min-height:44px}
+.mini img{width:34px;height:34px;border-radius:50%;object-fit:cover;background:#fff}
+.tw{border:1px solid var(--line);border-radius:18px;background:var(--card);overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;font-size:14px;width:max-content;min-width:100%}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle;white-space:pre-line;line-height:1.4}
+thead th{background:var(--card);font-weight:500;font-size:13px;vertical-align:bottom;min-width:92px}
+thead th img{width:64px;height:64px;object-fit:contain;margin:0 auto 6px;background:#fff;border-radius:8px}
+th.rowh{position:sticky;left:0;z-index:1;background:var(--card);text-align:left;font-weight:500;min-width:108px;border-right:1px solid var(--line)}
+tr.grp th{background:var(--beige);color:var(--sand);text-align:left;font-size:13px;padding:6px 10px}
+tr.grp th:first-child{position:sticky;left:0}
+td.me,th.me{background:color-mix(in srgb,var(--rosebg) 70%,var(--card))}
+td.na{color:color-mix(in srgb,var(--soft) 55%,transparent)}
+td small{display:block;font-size:12px;color:var(--soft)}
+td.sub{font-size:13px;vertical-align:top;text-align:left}
+.cap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--soft);margin-bottom:10px}
+.prods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pc{display:flex;flex-direction:column;gap:4px;scroll-margin-top:16px}
+.pc.me{border-color:var(--rose)}
+.pc .top{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;margin-bottom:6px}
+.pc .top img{width:96px;height:96px;object-fit:contain;background:#fff;border-radius:12px;border:1px solid var(--line)}
+.pc .brand{font-size:13px;color:var(--sand)}
+.pc .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:14px;padding:3px 10px;border-radius:8px;background:var(--beige)}
+.warn{margin-top:8px;font-size:14px;background:var(--rosebg);color:var(--roseink);border-radius:10px;padding:8px 12px}
+.caution{font-size:13px;color:var(--red);margin-top:6px;line-height:1.5}
+table.ul{width:220px;min-width:0;margin-top:10px;font-size:13px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+table.ul caption{caption-side:top;text-align:left;font-size:13px;color:var(--sand);padding-bottom:4px}
+table.ul th,table.ul td{padding:5px 12px;white-space:nowrap}
+table.ul th{background:var(--beige);font-weight:500;text-align:left}
+table.ul tr:last-child th,table.ul tr:last-child td{border-bottom:0}
+.talk{background:var(--rosebg);border-radius:22px;padding:clamp(20px,4vw,36px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 28px;align-items:center}
+.talk .ex{font-size:14px;color:var(--soft);margin-top:8px}
+.handle{font-size:14px;color:var(--soft);margin-top:6px;text-align:center}
+footer{padding:32px 0 48px;font-size:13px;color:var(--soft)}
+footer ul{padding-left:18px;margin:10px 0 0}
+.sign{font-family:"Gowun Dodum",sans-serif;font-size:22px;color:var(--ink);margin:6px 0 24px}
+@media(min-width:900px){nav.jump{position:sticky;top:0;z-index:5;background:var(--bg);padding-bottom:10px}}
+@media(max-width:760px){.shelf{grid-template-columns:repeat(4,minmax(0,1fr))}.prods{grid-template-columns:minmax(0,1fr)}.note,.talk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.pick{grid-template-columns:minmax(0,1fr)}.pick .ph{max-width:220px}table{font-size:13px}th,td{padding:8px 7px}thead th{min-width:84px}thead th img{width:52px;height:52px}th.rowh{min-width:92px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.shelf a{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero wrap">
+  <p class="eyebrow">다니약사 정리본 · 우리 아이 종합영양제</p>
+  <h1>우리 아이 종합영양제,<br>뭘 골라야 할까요?</h1>
+  <p class="intro">안녕하세요, 다니약사예요! 약사인 저도 아이를 낳기 전엔 "어린이 영양제 다 비슷한 거 아니야?" 했던 시절이 있었어요. 엄마가 되고 나니 하나를 골라도 내 아이에게 맞는 걸로 깐깐하게 고르고 싶더라구요. <b>공부는 제가 할게요.</b> 11가지 제품을 성분표 기준으로 꼼꼼히 비교해 봤어요.</p>
+  <a class="promo" href="https://papas-promise.com/surl/P/105" target="_blank" rel="noopener">
+    <div><strong>이뮨파파 5차 팝업 공구 진행 중 · 12/13까지</strong><span>약사 엄마의 정착템, 1년 넘게 먹이고 있는 면역 중심 종합영양제</span></div>
+    <span class="btn">공구 보러가기 →</span>
+  </a>
+  <div class="shelf" id="shelf" aria-label="비교한 제품 11가지"></div>
+</header>
+
+<div class="wrap">
+  <nav class="jump" id="jump" aria-label="바로가기">
+    <a href="#func">성분별 기능</a>
+    <a href="#pick">약사 엄마의 선택</a>
+    <a href="#worry">고민별로 찾기</a>
+    <a href="#compare">한눈에 비교</a>
+    <a href="#detail">제품별 자세히</a>
+    <a href="#talk">상담하기</a>
+  </nav>
+</div>
+
+<section class="band wrap" style="padding-bottom:0">
+  <div class="note">
+    <div>
+      <p>요즘 가장 많이 팔리는 아이 영양제는 단연 멀티비타민이에요. 그런데 유명하다고 우리 아이에게 다 맞는 건 아니에요!</p>
+      <ul>
+        <li>아이의 <b>체질과 식습관</b>에 따라</li>
+        <li>아이의 <b>지금 고민</b>에 따라</li>
+      </ul>
+      <p style="margin-top:6px">보충해야 하는 성분이 달라요.</p>
+    </div>
+    <p class="big">진짜 차이는 부원료에 있어요.<br><span style="font-size:16px;color:var(--soft);font-family:'Noto Sans KR',sans-serif">비타민·미네랄 주원료 함량은 대부분 비슷비슷하거든요.</span></p>
+  </div>
+</section>
+
+<section class="band wrap" id="func">
+  <h2>영양 성분별 기능 한눈에 보기</h2>
+  <p class="lead">먼저 어떤 성분이 어떤 역할을 하는지 알아볼까요? 우리 아이에게 어떤 보충이 필요한지 같이 확인해 보아요.</p>
+  <div class="grid3" id="funcs"></div>
+</section>
+
+<section class="band wrap" id="pick">
+  <h2>약사 엄마의 선택, 이뮨파파</h2>
+  <p class="lead">"그래서 약사님 아이는 뭘 먹여요?" 많이 물어보시는데요, 저는 이뮨파파를 선택했어요.</p>
+  <div class="card pick">
+    <div class="ph"><img src="img/immunepapa.webp" alt="이뮨파파 제품 사진"></div>
+    <div>
+      <h3>제가 저희 아이에게 1년 넘게 먹이는 영양제예요</h3>
+      <ul class="checks">
+        <li>비타민B군 함량을 꽉 채워 기력 보강</li>
+        <li>마그네슘 포함 필수 미네랄(마그네슘·구리·아연·셀렌·크롬·망간)로 긴장도 완화</li>
+        <li>면역 관련 근거 있는 부원료(엘더베리·커큐민·베타글루칸·퀘르세틴)까지 한 포에</li>
+      </ul>
+      <div class="quote">
+        <p>기질이 예민하고 면역이 약했던 첫째. 기관생활도 안 하는데 50일경 요로감염을 시작으로 독감, RSV, 수족구까지 유행병은 다 걸렸던 것 같아요. 엄마 아빠 모두 비염이라 환절기마다 콧물, 기침, 편도염이 저희 아이의 가을 루틴이었구요.</p>
+        <p>이뮨파파 1년, <b>병원 가는 횟수가 확 줄었어요.</b> 거짓말처럼 환절기인데도 콧물도 안 나고 감기에 안 걸리고 있어요!</p>
+      </div>
+      <div class="deal">
+        <dl>
+          <dt>공구</dt><dd><b>5차 팝업 공구 · 12/13까지</b></dd>
+          <dt>소비기한</dt><dd>2028.09.28</dd>
+          <dt>배송</dt><dd>바로배송</dd>
+          <dt>권장 용량</dt><dd><ul>
+            <li>24~36개월: 면역력이 떨어질 때(감기·독감) 2~3주 정도 1포로 증량 가능</li>
+            <li>만 3세(36개월)~5세: 하루 한 번 1포</li>
+            <li>만 6세 이상: 하루 두 번 1포씩 (하루 총 2포)</li>
+          </ul></dd>
+        </dl>
+        <div><a class="btn" href="https://papas-promise.com/surl/P/105" target="_blank" rel="noopener">이뮨파파 공구 보러가기 →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band wrap" id="worry">
+  <h2>고민별로 찾기</h2>
+  <p class="lead">우리 아이 고민에 맞는 제품을 골라 봤어요. 제품 이름을 누르면 자세한 설명으로 넘어가요.</p>
+  <div class="worry" id="worries"></div>
+</section>
+
+<section class="band wrap" id="compare">
+  <h2>한눈에 비교</h2>
+  <p class="lead">비타민·미네랄 함량에도 차이가 있지만, 부원료 차이가 크다는 게 한눈에 보이죠?</p>
+  <div class="cap"><span>어린이 종합비타민 비교 · @dani_yaksa</span><span>옆으로 밀어서 11개 제품을 모두 볼 수 있어요 →</span></div>
+  <div class="tw"><table id="tbl"></table></div>
+</section>
+
+<section class="band wrap" id="detail">
+  <h2>제품별 자세히</h2>
+  <p class="lead">시간 없으신 분들은 "이런 아이에게" 부분만 보셔도 괜찮아요.</p>
+  <div class="prods" id="prods"></div>
+</section>
+
+<section class="band wrap" id="talk">
+  <div class="talk">
+    <div>
+      <h2>우리 아이 영양제 세팅, 같이 고민해요</h2>
+      <p>아이 연령 / 지금 먹이고 있는 영양제 / 고민되는 생활습관을 함께 적어서 보내주세요. 심층 상담 도와드릴게요. 공구 제품이 아니더라도 영양제 고민, 약 상담은 언제든 환영이에요.</p>
+      <p class="ex">예: 밤에 자주 깬다, 편식이 심하다, 감기에 자주 걸린다, 최근 독감에 걸렸다, 잠들기 어려워한다</p>
+    </div>
+    <div>
+      <a class="btn" href="https://www.instagram.com/dani_yaksa" target="_blank" rel="noopener">인스타그램 DM 보내기 →</a>
+      <p class="handle">@dani_yaksa</p>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <p class="sign">우리, 건강하게 함께 키워요!<br><span style="font-size:17px;color:var(--soft)">다니약사 올림</span></p>
+  <ul>
+    <li>제품 성분은 각 제품의 공개된 성분표를 바탕으로 정리했어요. 제품 리뉴얼 등으로 실제와 다를 수 있으니, 구매 전 제품 정보를 한 번 더 확인해 주세요.</li>
+    <li>이 내용은 일반적인 건강 정보로, 의사·약사의 진료나 상담을 대신하지 않아요.</li>
+    <li>아이의 건강 상태, 체질, 복용 중인 약에 따라 맞는 제품이 다를 수 있으니, 필요하면 전문가와 상담해 주세요.</li>
+    <li>이 자료의 무단 복제·배포를 금합니다.</li>
+  </ul>
+</footer>
+
+<script>
+{
+const P=[
+{id:"immunepapa",brand:"아빠의 약속",name:"이뮨파파",th:"이뮨파파",me:1,age:"12개월 이상",dose:"2포",
+ v:{A:"",B1:"8 mg",B2:"6 mg",B3:"10 mg",B5:"5 mg",B6:"6 mg",B7:"10 ug",B9:"340 ug",B12:"50 ug",D:"400 IU",K:"30 ug",E:"",C:""},
+ m:{Ca:"",Mg:"100 mg",Mgn:"4중복합(산화 25mg)",Zn:"4 mg",Cu:"0.24 mg",Se:"30 ug",Mn:"1.5 mg",Cr:"30 ug"},
+ sub:["메리바커큐민 50 mg","퀘르세틴 100 mg","엘더베리 100 mg","베타글루칸 220mg","미오이노시톨"],
+ feat:"면역력 개선에 집중하고, 에너지 대사에 필요한 성분으로 구성했어요. 비타민B군 함량이 높고 필수 미네랄(마그네슘, 구리, 아연, 셀렌, 크롬, 망간)까지 한 번에 챙길 수 있어요.",
+ who:["편식하는 아이","잔병치레가 잦아 면역력을 키워줘야 하는 아이","군것질을 많이 해 염증 완화가 필요한 아이","활동량이 많아 에너지를 보충해줘야 하는 아이","혈액 보강이 필요한 아이"]},
+{id:"mytaminup",brand:"네이쳐스팜",name:"마이타민업",th:"마이타민업",age:"12개월 이상",dose:"2포",
+ v:{B1:"1.2 mg",B2:"1.5 mg",B3:"15 mg",B6:"1.5 mg"},m:{Zn:"2.8 mg"},
+ sub:["아미노산","울금추출분말","비타민C"],
+ feat:"아이 키우는 엄마라면 한 번쯤 들어본 스테디셀러예요. 맛이 좋아 웬만한 아이들은 잘 먹어요.",
+ who:["딱히 큰 고민은 없지만 영양제를 챙겨주고 싶을 때 무난하게","맛에 아주 예민한 아이 (기호성이 좋아요)"]},
+{id:"dodamkids",brand:"엔큐엔에이",name:"도담키즈드림",th:"도담키즈드림",age:"12개월 이상",dose:"2포",
+ v:{B1:"2 mg",B2:"2 mg",B3:"15 mg",B5:"5 mg",B6:"2 mg",B9:"340 ug"},m:{Zn:"3 mg"},
+ sub:["프락토올리고당","레드비트농축액","실크펩타이드","젖산칼슘","소화효소"],
+ feat:"엽산, 레드비트가 들어 있어 조혈 작용에 도움을 줘요. 소화효소도 들어 있어요.",
+ who:["소화가 더디고 입이 짧은 아이"]},
+{id:"ibeltamin",brand:"종근당",name:"벨더웰 아이벨타민",th:"벨더웰 \n아이벨타민",age:"12개월 이상",dose:"2포",
+ v:{B1:"1.2 mg",B2:"1.4 mg",B3:"15 mg",B6:"1.5 mg"},m:{Mg:"105 mg",Zn:"4.25 mg",Se:"30.25 ug"},
+ sub:["아미노산 8종","아세로라","파파야추출물","해조혼합물","스피루리나","클로렐라"],
+ feat:"마그네슘 105 mg 함유로 신경 안정과 근육 이완에 도움을 줄 수 있어요.",
+ who:["긴장도가 높고 예민한 아이","잘 때 유독 뒤척이는 아이"],
+ caution:"당 함량이 높아요. 1일 섭취량당 당 10g이 들어 있어 주의가 필요해요. (아이 하루 당 섭취 권장량은 20~25g이에요)"},
+{id:"childlife",brand:"차일드라이프",name:"멀티비타민&미네랄",th:"차일드라이프",age:"12개월 이상",dose:"2티스푼",
+ v:{A:"700 IU",B1:"2 mg",B2:"2 mg",B3:"10 mg",B5:"7 mg",B6:"2 mg",B7:"65 ug",B9:"132 ug",B12:"6 ug",D:"280 IU",E:"13 mg \n(19.4 IU)",C:"135 mg"},
+ m:{Mg:"15 mg",Zn:"5 mg",Se:"35 ug",Mn:"1.5 mg",Cr:"7 ug"},
+ sub:["칼슘","요오드","이노시톨","칼륨"],
+ feat:"비타민A와 미량 미네랄이 들어 있어요.",who:[],
+ caution:"과당 함유. 1일 섭취량(10ml)당 당 6g이 포함되어 있어 주의가 필요해요."},
+{id:"hivita",brand:"더하다",name:"더하이비타",th:"더하이비타",age:"12개월 이상",dose:"2포",
+ v:{B1:"1.2 mg",B2:"1.4 mg",B3:"15 mg",B6:"1.5 mg",B7:"30 ug",E:"3 mg\n(4.5 IU)"},m:{},
+ sub:["아쿠아민마그네슘","아미노산","리포퍼철","엘더베리농축액","아세로라","맥주효모","프락토올리고당"],
+ feat:"철분이 함께 들어 있어요. 소화에 도움을 주는 성분, 성장 관련 도움을 주는 부원료를 배합했어요.",
+ who:["전반적인 활력 상태를 끌어올리고 싶은 아이","기운이 없는 아이"]},
+{id:"barotamin",brand:"",name:"바로타민",th:"바로타민",age:"12개월 이상",dose:"1포",
+ v:{A:"700 IU",B1:"1.2 mg",B2:"1.4 mg",B3:"15 mg",B6:"1.5 mg",B7:"30 ug",E:"16.4 IU"},m:{Zn:"8.5 mg"},
+ sub:["엘더베리농축액","칼슘","글루콘산마그네슘"],
+ feat:"아연과 엘더베리가 들어 있어 면역력에 도움이 되나, 1포당 아연 함량이 꽤 높아요. <b>36개월 이상</b> 추천해요. 함께 먹는 다른 영양제에 아연이 추가로 들어 있지 않은지 잘 보셔야 해요.",
+ zinc:1,
+ who:[]},
+{id:"twoxb",brand:"",name:"투엑스비 츄어블",th:"투엑스비\n츄어블",age:"만 3세 이상",dose:"2정",
+ v:{A:"2000 IU",B1:"2 mg",B2:"2.3 mg",B3:"10 mg",B5:"6 mg",B6:"2.7 mg",B9:"200 ug",B12:"6 ug",D:"500 IU",E:"10 IU",C:"100 mg"},
+ m:{Ca:"59 mg",Mg:"3.8 mg",Mgn:"글리세로인산Mg",Zn:"4.98 mg"},
+ sub:[],
+ feat:"눈에 띄는 부원료가 없는 게 옥의 티지만, 전반적인 비타민과 미네랄 구성·함량이 정말 좋아요! 뭐 하나 빠지는 게 없어요.",
+ who:["일반의약품으로 구성 좋은 아이 영양제를 챙겨주고 싶을 때"]},
+{id:"tenten",brand:"",name:"텐텐",th:"텐텐",age:"만 3세 이상",dose:"2정",
+ v:{A:"2000 IU",B1:"2 mg",B2:"1 mg",B3:"10.8 mg",B6:"2.7 mg",B9:"240 ug",B12:"6 ug",D:"500 IU",E:"10 IU",C:"50 mg"},
+ m:{Ca:"31 mg",Mg:"3.56 mg"},
+ sub:["코큐텐 1 mg"],
+ feat:"코큐텐이 들어 있는 점은 좋으나 백당이 함유되어 있는 게 아쉬워요. <b>양치 꼭 하기!</b>",
+ who:["부원료보다 기본 비타민을 고르게 챙겨주고 싶을 때"]},
+{id:"tyrano",brand:"",name:"티라노골드플러스",th:"티라노골드\n플러스",age:"만 3세 이상",dose:"2정",
+ v:{A:"2000 IU",B1:"2 mg",B2:"2.3 mg",B3:"11 mg",B6:"2.76 mg",B7:"200 ug",B12:"6 ug",D:"500 IU",E:"10 IU",C:"60 mg"},
+ m:{Ca:"59 mg",Mg:"2.5 mg",Zn:"4 mg"},
+ sub:["철분 3.5 mg","홍삼 4 mg","작약 10 mg","황기 10 mg"],
+ feat:"구성, 함량, 부원료까지 좋아요! 특히 철분까지 들어 있어서 종합영양제로 손색이 없어요.",
+ who:["밥을 잘 안 먹고 기력이 허약한 아이"],warn:"열이 많고 땀이 많은 아이들은 홍삼, 황기가 잘 안 맞을 수 있어요."},
+{id:"dodamtriple",brand:"",name:"도담도담 트리플비타",th:"도담도담 \n트리플비타",age:"12개월 이상",dose:"1포",
+ v:{A:"2000 IU",B1:"2.47 mg",B2:"5 mg",B3:"10.8 mg",B6:"3.29 mg",E:"10 IU",C:"60 mg"},
+ m:{Mg:"2.5 mg",Zn:"5 mg"},
+ sub:["홍삼 8 mg","작약 10 mg","황기 10 mg"],
+ feat:"구성, 함량, 부원료까지 좋아요! 홍삼, 황기, 작약이 함께 들어 있어요.",
+ who:["밥을 잘 안 먹고 기력이 허약한 아이"],warn:"열이 많고 땀이 많은 아이들은 홍삼, 황기가 잘 안 맞을 수 있어요."}
+];
+const byId=Object.fromEntries(P.map(p=>[p.id,p]));
+const img=p=>`img/${p.id}.webp`;
+const flat=s=>s.replace(/\s*\n\s*/g," ").trim();
+
+document.getElementById("shelf").innerHTML=P.map(p=>`<a href="#p-${p.id}" class="${p.me?"me":""}"><img src="${img(p)}" alt="" loading="lazy">${flat(p.th)}</a>`).join("");
+
+const ic={
+shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
+bolt:'<path d="M13 3L5 14h6l-1 7 8-11h-6z"/>',
+drop:'<path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"/>',
+moon:'<path d="M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z"/>',
+bowl:'<path d="M3 11h18a9 9 0 0 1-18 0zM8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4"/>'};
+const F=[
+["shield","면역력 개선","베타글루칸, 커큐민, 퀘르세틴, 엘더베리, 아연, 비타민D, 셀렌",["잔병치레가 잦은 아이","비염 등 알러지가 있는 아이","감기, 독감, 수족구 등 감염병에 잘 걸리는 아이"]],
+["bolt","에너지 대사","비타민B군, 아미노산, 황기, 실크펩타이드",["금방 지쳐하는 아이","아침에 일어나기 힘들어 하는 아이"]],
+["drop","조혈 작용 및 뼈 성장","철분, 레드비트, 엽산, 비타민B6, B12, 비타민D, 아르기닌",["얼굴이 창백한 아이","밤에 자주 깨는 아이"]],
+["moon","긴장 완화","칼슘, 마그네슘",["짜증내고 보채는 아이","땀 많이 흘리는 아이","잠에 잘 들지 못하는 아이"]],
+["bowl","소화 기능 보조","파파인, 브로멜라인, 프리바이오틱스, 각종 소화효소",["배앓이가 잦은 아이","입이 짧은 아이"]]];
+document.getElementById("funcs").innerHTML=F.map(([k,t,s,w])=>`<div class="card fn"><h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">${ic[k]}</svg></span>${t}</h3><p class="lbl">영양 성분</p><p>${s}</p><p class="lbl">이런 아이에게 필요해요</p><ul>${w.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
+
+const W=[
+["간식만 좋아하고 밥을 잘 안 먹어요",["immunepapa","hivita"]],
+["잠에 잘 못 들고 예민해요",["immunepapa","ibeltamin"]],
+["늘 지쳐하고 허약해요",["tyrano","dodamtriple"]],
+["데일리 영양 루틴 케어가 필요해요",["dodamkids","twoxb"]],
+["유독 자주 아프고 감염병에 잘 걸려요",["immunepapa","hivita"]]];
+document.getElementById("worries").innerHTML=W.map(([t,ids])=>`<div class="card"><h3>${t}</h3><div class="mini">${ids.map(i=>{const p=byId[i];return `<a href="#p-${i}"><img src="${img(p)}" alt="">${flat(p.th)}</a>`}).join("")}</div></div>`).join("");
+
+const VR=[["A","A"],["B1","B1"],["B2","B2"],["B3","B3(나이아신)"],["B5","B5(판토텐산)"],["B6","B6(피리독신)"],["B7","B7(비오틴)"],["B9","B9(엽산)"],["B12","B12"],["D","D"],["K","K"],["E","E"],["C","C"]];
+const MR=[["Ca","칼슘"],["Mg","마그네슘"],["Zn","아연"],["Cu","구리"],["Se","셀렌"],["Mn","망간"],["Cr","크롬"]];
+const cell=(p,val,extra="")=>val?`<td class="${p.me?"me":""}">${val}${extra}</td>`:`<td class="na ${p.me?"me":""}">–</td>`;
+let h=`<thead><tr><th class="rowh">제품</th>${P.map(p=>`<th class="${p.me?"me":""}"><img src="${img(p)}" alt="">${p.th}</th>`).join("")}</tr></thead><tbody>`;
+h+=`<tr><th class="rowh">연령</th>${P.map(p=>cell(p,p.age)).join("")}</tr>`;
+h+=`<tr><th class="rowh">함량 기준</th>${P.map(p=>cell(p,p.dose)).join("")}</tr>`;
+h+=`<tr class="grp"><th>주원료 · 비타민</th><th colspan="${P.length}"></th></tr>`;
+h+=VR.map(([k,l])=>`<tr><th class="rowh">${l}</th>${P.map(p=>cell(p,p.v[k])).join("")}</tr>`).join("");
+h+=`<tr class="grp"><th>주원료 · 미네랄</th><th colspan="${P.length}"></th></tr>`;
+h+=MR.map(([k,l])=>`<tr><th class="rowh">${l}</th>${P.map(p=>cell(p,p.m[k],k==="Mg"&&p.m.Mgn?`<small>${p.m.Mgn}</small>`:"")).join("")}</tr>`).join("");
+h+=`<tr class="grp"><th>부원료</th><th colspan="${P.length}"></th></tr>`;
+h+=`<tr><th class="rowh">부원료</th>${P.map(p=>p.sub.length?`<td class="sub ${p.me?"me":""}">${p.sub.join("\n")}</td>`:`<td class="na ${p.me?"me":""}">–</td>`).join("")}</tr></tbody>`;
+document.getElementById("tbl").innerHTML=h;
+
+document.getElementById("prods").innerHTML=P.map(p=>`<article class="card pc ${p.me?"me":""}" id="p-${p.id}">
+<div class="top"><img src="${img(p)}" alt="${p.name} 제품 사진" loading="lazy"><div>${p.brand?`<p class="brand">${p.brand}</p>`:""}<h3>${p.name}</h3><div class="tags">${p.me?'<span class="tag">약사 엄마 추천</span>':""}<span class="tag b">${p.age}</span><span class="tag b">1일 ${p.dose}</span></div></div></div>
+<p class="lbl">부원료</p>${p.sub.length?`<div class="chips">${p.sub.map(s=>`<span>${s}</span>`).join("")}</div>`:"<p>없음</p>"}
+<p class="lbl">특징</p><p>${p.feat}</p>
+${p.zinc?`<table class="ul"><caption>아연 상한섭취량</caption><tr><th>1~2세</th><td>6 mg</td></tr><tr><th>3~5세</th><td>9 mg</td></tr></table>`:""}
+${p.caution?`<p class="caution">${p.caution}</p>`:""}
+${p.who.length?`<p class="lbl">이런 아이에게</p><ul>${p.who.map(w=>`<li>${w}</li>`).join("")}</ul>`:""}
+${p.warn?`<p class="warn">${p.warn}</p>`:""}
+</article>`).join("");
+
+const links=[...document.querySelectorAll("#jump a")];
+const secs=links.map(a=>document.querySelector(a.getAttribute("href")));
+const spy=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}})},{rootMargin:"-40% 0px -55% 0px"});
+secs.forEach(s=>s&&spy.observe(s));
+}
+</script>
+</body>
+</html>
